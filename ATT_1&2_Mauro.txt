@@ -1,0 +1,39 @@
+void main() {
+  int anoAtual = DateTime.now().year;
+  idade({int ano = 0}){
+    return anoAtual-ano;
+  }
+  int valor = idade(ano:1977);
+  print(valor);
+}
+
+import 'dart:math';
+void main() {
+  area(int raio){
+    return pi*(raio*raio);
+  }
+  double areaCirculo = area(5);
+  print(areaCirculo);
+}
+
+double media(List<double> numeros){
+  
+  double soma = numeros.reduce((a, b) => a + b);
+  return soma / numeros.length;
+}
+
+void main(){
+  var notas = [4.5, 9.2, 7.8];
+  var notafinal = media(notas);
+  
+  print(notafinal);
+  
+}
+
+void main() {
+var notas = [8.5, 4.0, 7.5, 9.0, 5.5, 3.0, 10.0, 6.0];
+var aprovados = notas.where((double x) => x >= 6 ? true : false );
+var soma = aprovados.reduce((resultado, proximo) => resultado + proximo);
+var media = soma / aprovados.length;
+print(media);
+}
